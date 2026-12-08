@@ -1,0 +1,6 @@
+{
+  "name": "Haus Skul PNG",
+  "description": "Papua New Guinea Grade 5 and Grade 6 Primary School AI Teacher aligned with the Standards-Based Curriculum (SBC), featuring step-by-step lessons, visual learning activities, exam preparation, and weekly parental progress reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
